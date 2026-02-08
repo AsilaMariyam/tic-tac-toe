@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Antigravity Tic-Tac-Toe</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <canvas id="bgCanvas"></canvas>
+    <div class="container">
+        <header>
+            <h1>Tic-Tac-Toe <span class="highlight">Antigravity</span></h1>
+            <div class="game-status" id="gameStatus">Player X's Turn</div>
+        </header>
+
+        <div class="controls">
+            <button id="pvpBtn" class="mode-btn active">Player vs Player</button>
+            <button id="pvcBtn" class="mode-btn">Player vs Computer</button>
+            <button id="restartBtn" class="restart-btn">Restart Game</button>
+        </div>
+
+        <div class="game-board" id="gameBoard">
+            <div class="cell" data-index="0"></div>
+            <div class="cell" data-index="1"></div>
+            <div class="cell" data-index="2"></div>
+            <div class="cell" data-index="3"></div>
+            <div class="cell" data-index="4"></div>
+            <div class="cell" data-index="5"></div>
+            <div class="cell" data-index="6"></div>
+            <div class="cell" data-index="7"></div>
+            <div class="cell" data-index="8"></div>
+        </div>
+    </div>
+
+    <div id="resultModal" class="modal">
+        <div class="modal-content">
+            <h2 id="winnerMessage"></h2>
+            <button id="newGameBtn">Play Again</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
